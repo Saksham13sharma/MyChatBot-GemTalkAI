@@ -15,7 +15,7 @@ const App = () => {
     setLoadingStatus(true);
 
     try {
-      const res = await axios.post("http://localhost:8120/ask", { question });
+      const res = await axios.post("https://mychatbot-gemtalkai-1.onrender.com/ask", { question });
 
       const finalRes = res.data;
       const output =
